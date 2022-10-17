@@ -1,4 +1,4 @@
-**Nombre:** _Maria Paula Montaño _
+**Nombre:** _Maria Paula Montaño_
 
 **Ciudad:** _Loja_
 
